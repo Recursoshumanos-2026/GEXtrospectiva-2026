@@ -22,7 +22,7 @@
 .finale .celebrate-hint{font-size:16px;line-height:1.4;margin-bottom:10px}
 .finale .celebrate-button{font-size:clamp(16px,1.7vw,22px);padding:14px 18px;white-space:normal;text-align:center}
 .finale #celebrate-result{min-height:40px;line-height:1.1;margin-top:12px;font-size:clamp(26px,3vw,38px)}
-.finale #restart{font-size:15px;padding:9px 16px}
+.finale #restart{font-size:15px;padding:9px 16px;display:block;margin-top:24px}
 .music-panel{position:fixed;z-index:20;top:86px;right:4.5vw;width:min(420px,91vw);max-height:calc(100dvh - 160px);overflow:auto;background:#112944;border:1px solid #79a9e67a;border-radius:17px;padding:17px;box-shadow:0 18px 55px #0008}
 .music-panel[hidden]{display:none!important}.music-panel.minimized{transform:translateX(calc(100% + 7vw));pointer-events:none}
 .music-top{display:flex;justify-content:space-between;align-items:center;gap:10px}.music-top h3{margin:0;font-size:19px}
@@ -87,14 +87,14 @@ body{overflow-x:hidden}
 .video-card{min-width:0;border:1px solid #345273;border-radius:18px;padding:12px;background:#0a192b}
 .video-heading{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:0 0 8px}
 .video-heading h3{font-size:clamp(18px,2vw,27px);margin:0;color:#f4f8ff}
-.video-department{font-size:clamp(13px,1.3vw,17px);font-weight:600;color:#80bdff;margin:0}
+.video-department{font-size:clamp(15px,1.5vw,20px);font-weight:600;color:#80bdff;margin:0}
 .video-media{display:grid;place-items:center;background:#040b17;border-radius:12px;overflow:hidden;position:relative}
 .video-media video{width:100%;height:clamp(160px,39vh,440px);object-fit:contain;display:block}
 .video-nav{margin-top:10px}
 .video-choices{display:grid;gap:7px;max-height:50vh;overflow:auto;align-self:center}
 .video-choices button{width:100%;text-align:left;border:1px solid #345273;border-radius:10px;padding:9px 12px;background:#0c233d;color:#f4f8ff;display:flex;flex-direction:column;gap:4px;line-height:1.15;min-width:0}
 .video-choices button strong{font-size:clamp(13px,1.4vw,16px)}
-.video-choices button small{color:#a6c0dc;font-size:12px}
+.video-choices button small{color:#a6c0dc;font-size:14px}
 .video-choices button.chosen{border-color:#80bdff;background:#173c64;box-shadow:inset 3px 0 #80bdff}
 .slide[data-title="Mensagem dos gestores"]{align-items:center}
 .slide[data-title="Mensagem dos gestores"] h2{font-size:clamp(30px,4.2vw,62px);margin:8px 0}
