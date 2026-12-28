@@ -15,7 +15,7 @@ window.VIDEOS = [
   {
     "grupo": "gestores",
     "titulo": "Mark Lauthart",
-    "departamento": "Audiovisual",
+    "departamento": "Comunicação Visual",
     "arquivo": "gestor-mark-lauthart.mp4"
   },
   {
