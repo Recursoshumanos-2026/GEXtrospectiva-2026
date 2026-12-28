@@ -76,3 +76,28 @@ body{overflow-x:hidden}
 .hero .hero-logo-word .hero-logo-white{display:none}
 .hero .wordmark em{color:#d0e3ff}
 .hero .year-wordmark{font-size:.43em;margin-top:.30em}
+
+/* GEXtrospectiva — revisão de dezembro */
+.family-neutral{color:#d4deeb}
+.mothers{color:#f49bb9}
+.fathers{color:#78b6ff}
+[data-icon="rabbit"] .rabbit-ears{transform-origin:12px 10px;animation:rabbit-wiggle 2.6s ease-in-out infinite}
+@keyframes rabbit-wiggle{0%,75%,100%{transform:rotate(0deg)}82%{transform:rotate(-9deg)}90%{transform:rotate(8deg)}}
+.video-carousel{display:grid;grid-template-columns:minmax(0,1fr) minmax(215px, .46fr);gap:20px;align-items:center;margin:14px auto 0;max-width:1120px;width:100%}
+.video-card{min-width:0;border:1px solid #345273;border-radius:18px;padding:12px;background:#0a192b}
+.video-heading{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:0 0 8px}
+.video-heading h3{font-size:clamp(18px,2vw,27px);margin:0;color:#f4f8ff}
+.video-department{font-size:clamp(13px,1.3vw,17px);font-weight:600;color:#80bdff;margin:0}
+.video-media{display:grid;place-items:center;background:#040b17;border-radius:12px;overflow:hidden;position:relative}
+.video-media video{width:100%;height:clamp(160px,39vh,440px);object-fit:contain;display:block}
+.video-nav{margin-top:10px}
+.video-choices{display:grid;gap:7px;max-height:50vh;overflow:auto;align-self:center}
+.video-choices button{width:100%;text-align:left;border:1px solid #345273;border-radius:10px;padding:9px 12px;background:#0c233d;color:#f4f8ff;display:flex;flex-direction:column;gap:4px;line-height:1.15;min-width:0}
+.video-choices button strong{font-size:clamp(13px,1.4vw,16px)}
+.video-choices button small{color:#a6c0dc;font-size:12px}
+.video-choices button.chosen{border-color:#80bdff;background:#173c64;box-shadow:inset 3px 0 #80bdff}
+.slide[data-title="Mensagem dos gestores"]{align-items:center}
+.slide[data-title="Mensagem dos gestores"] h2{font-size:clamp(30px,4.2vw,62px);margin:8px 0}
+.slide[data-title="Mensagem dos gestores"] .lead{margin:8px 0;font-size:clamp(16px,1.3vw,20px)}
+@media(max-width:760px){.video-carousel{grid-template-columns:1fr;gap:10px}.video-choices{grid-template-columns:repeat(2,minmax(0,1fr));max-height:none}.video-media video{height:34vh}.video-card{padding:9px}.video-choices button{padding:8px}.slide[data-title="Mensagem dos gestores"]{align-items:start}}
+@media(prefers-reduced-motion:reduce){[data-icon="rabbit"] .rabbit-ears{animation:none}}
