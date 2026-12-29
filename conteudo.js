@@ -43,6 +43,12 @@ window.VIDEOS = [
     "arquivo": "gestor-allan-brandao.mp4"
   },
   {
+    "grupo": "gestores",
+    "titulo": "Emerson",
+    "departamento": "BackEnd de MKT",
+    "arquivo": "gestor-emerson.mp4"
+  },
+  {
     "grupo": "ceos",
     "titulo": "Gabriel Gomes",
     "departamento": "COO, CFO, CTO",
