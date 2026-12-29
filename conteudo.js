@@ -35,5 +35,12 @@ window.VIDEOS = [
     "titulo": "Davi Silva",
     "departamento": "Tecnologia e Dados",
     "arquivo": "gestor-davi-silva.mp4"
+  },
+  {
+    "grupo": "gestores",
+    "titulo": "Allan Brandão",
+    "departamento": "Afiliação",
+    "arquivo": "gestor-allan-brandao.mp4"
   }
 ];
+
