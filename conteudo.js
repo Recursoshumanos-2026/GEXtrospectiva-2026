@@ -41,6 +41,18 @@ window.VIDEOS = [
     "titulo": "Allan Brandão",
     "departamento": "Afiliação",
     "arquivo": "gestor-allan-brandao.mp4"
+  },
+  {
+    "grupo": "ceos",
+    "titulo": "Gabriel",
+    "departamento": "COO, CFO, CTO",
+    "arquivo": "ceo-gabriel.mp4"
+  },
+  {
+    "grupo": "ceos",
+    "titulo": "Gustavo",
+    "departamento": "CEO e CMO",
+    "arquivo": "ceo-gustavo.mp4"
   }
 ];
 
