@@ -44,15 +44,16 @@ window.VIDEOS = [
   },
   {
     "grupo": "ceos",
-    "titulo": "Gabriel",
+    "titulo": "Gabriel Gomes",
     "departamento": "COO, CFO, CTO",
     "arquivo": "ceo-gabriel.mp4"
   },
   {
     "grupo": "ceos",
-    "titulo": "Gustavo",
+    "titulo": "Gustavo Gomes",
     "departamento": "CEO e CMO",
     "arquivo": "ceo-gustavo.mp4"
   }
 ];
+
 
