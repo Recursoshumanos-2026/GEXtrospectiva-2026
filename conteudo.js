@@ -50,7 +50,7 @@ window.VIDEOS = [
   },
   {
     "grupo": "gestores",
-    "titulo": "Bruno",
+    "titulo": "Bruno Sousa",
     "departamento": "Afiliação",
     "arquivo": "gestor-bruno.mp4"
   },
