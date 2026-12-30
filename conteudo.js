@@ -44,7 +44,7 @@ window.VIDEOS = [
   },
   {
     "grupo": "gestores",
-    "titulo": "Emerson",
+    "titulo": "Emerson Lima",
     "departamento": "BackEnd de MKT",
     "arquivo": "gestor-emerson.mp4"
   },
