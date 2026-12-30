@@ -49,6 +49,12 @@ window.VIDEOS = [
     "arquivo": "gestor-emerson.mp4"
   },
   {
+    "grupo": "gestores",
+    "titulo": "Bruno",
+    "departamento": "Afiliação",
+    "arquivo": "gestor-bruno.mp4"
+  },
+  {
     "grupo": "ceos",
     "titulo": "Gabriel Gomes",
     "departamento": "COO, CFO, CTO",
